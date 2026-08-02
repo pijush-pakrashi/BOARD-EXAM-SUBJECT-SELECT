@@ -1,0 +1,147 @@
+{
+  "nav": {
+    "home": "Home",
+    "studentAdmission": "Cyber Cafe / Student Admission",
+    "schoolRegistration": "School Registration",
+    "adminDashboard": "School / Admin Portal",
+    "login": "School Login",
+    "logout": "Logout",
+    "language": "Language"
+  },
+  "home": {
+    "title": "Board Exam Subject Select & Admission Portal",
+    "subtitle": "Calculate Class 10 percentage, allocate eligible stream, and apply for Class 11-12 admission from Cyber Cafe or School.",
+    "description": "A legal web portal for Government & Private school admissions. Assistant Principals approve applications and receive stream upgrade payments directly.",
+    "studentCTA": "Apply for Admission (Cyber Cafe)",
+    "schoolCTA": "Register School / Assistant Principal",
+    "features": {
+      "sectionAllocation": { "title": "Auto Stream Allocation", "desc": "Instantly calculates Science (90-100%), Commerce (80-89%), or Arts (60-79%) based on marks." },
+      "autoPercentage": { "title": "Instant Percentage Calculation", "desc": "Enter 8 board subject marks to get exact percentage calculation." },
+      "qrPayment": { "title": "Direct QR Upgrade Payment", "desc": "Students scoring 85-89% can upgrade to Science by paying ₹1500 directly to the Assistant Principal UPI." },
+      "cyberSafe": { "title": "Cyber Cafe Friendly", "desc": "Students do not need account login. Cyber cafe operators can submit applications directly." },
+      "govtPrivate": { "title": "Govt & Private Schools", "desc": "Supports all education board schools across the state." },
+      "polytechnic": { "title": "Polytechnic Eligibility", "desc": "Auto highlights Polytechnic entrance exam eligibility for 65%+ marks." }
+    },
+    "stats": {
+      "schools": "Schools Registered",
+      "students": "Applications Processed"
+    },
+    "footer": {
+      "about": "About Portal",
+      "quickLinks": "Quick Links",
+      "contact": "Support Contact",
+      "disclaimer": "Approved Board Admission System",
+      "copyright": "© 2026 Board Exam Subject Select Portal. All rights reserved."
+    }
+  },
+  "dashboard": {
+    "title": "School Principal Dashboard",
+    "total_students": "Total Applications",
+    "total_schools": "Registered Schools",
+    "admissions": "Approved Admissions",
+    "revenue": "Upgrade Fees (₹)",
+    "stream_distribution": "Stream Allocation Breakdown",
+    "recent_admissions": "Student Applications Management",
+    "student": "Student Name",
+    "school": "Applied School",
+    "percentage": "Percentage",
+    "stream": "Assigned Stream",
+    "status": "Status",
+    "date": "Date",
+    "action": "Action",
+    "accept": "Approve / Accept",
+    "reject": "Reject"
+  },
+  "student": {
+    "registrationTitle": "Student Admission Form (Class 11-12)",
+    "steps": {
+      "personalInfo": "Student Details & Email",
+      "selectSchool": "Select Target School",
+      "enterMarks": "Enter Class 10 Marks",
+      "viewResult": "Result & Submission"
+    },
+    "fields": {
+      "name": "Student Full Name",
+      "admitCard": "Class 10 Admit Card Number",
+      "rollNo": "Roll & Number",
+      "email": "Student / Parent Email Address (for Notifications)",
+      "school": "Select School",
+      "schoolType": "School Category",
+      "govt": "Government School",
+      "private": "Private School"
+    },
+    "marksSection": "Class 10 Subject-wise Marks Entry",
+    "submit": "Submit Application to School",
+    "percentage": "Calculated Percentage",
+    "streamNames": "Allocated Stream"
+  },
+  "school": {
+    "registrationTitle": "School & Assistant Principal Registration",
+    "fields": {
+      "name": "School Full Name",
+      "type": "School Type",
+      "address": "School Address",
+      "district": "District",
+      "state": "State",
+      "pinCode": "PIN Code",
+      "phone": "School Phone",
+      "email": "School / Principal Email",
+      "principalName": "Assistant Principal / Head Master Name",
+      "designation": "Designation",
+      "upiId": "Assistant Principal UPI ID (For ₹1500 Science Upgrades)",
+      "accountHolder": "Account Holder Name"
+    }
+  },
+  "admission": {
+    "resultTitle": "Admission Status & Certificate",
+    "percentage": "Percentage Obtained",
+    "stream": "Allocated Stream",
+    "recommended": "Recommended Stream",
+    "upgraded": "Upgraded Stream",
+    "certificate": "Admission Application Slip",
+    "upgrade": "Upgrade to Science Stream",
+    "paymentPrompt": "Score is between 85% and 89.99%. Upgrade to Science stream by paying ₹1500 to the Assistant Principal.",
+    "polytechnicOption": "Eligible for Polytechnic Entrance Examination"
+  },
+  "payment": {
+    "title": "Science Stream Upgrade Fee Payment",
+    "amount": "Upgrade Fee: ₹1500",
+    "scanQR": "Scan School Principal QR Code to Pay",
+    "instructions": "Scan with any UPI App (GPay/PhonePe/Paytm). Amount goes to Assistant Principal Account.",
+    "confirm": "Confirm Payment & Submit Transaction ID",
+    "success": "Payment Verified & Stream Upgraded to Science",
+    "pending": "Payment Pending Verification"
+  },
+  "common": {
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "next": "Next Step",
+    "previous": "Previous Step",
+    "loading": "Processing...",
+    "error": "An error occurred",
+    "success": "Operation Successful!",
+    "required": "This field is required",
+    "invalidEmail": "Invalid email address",
+    "search": "Search...",
+    "filter": "Filter",
+    "noResults": "No records found",
+    "print": "Print Admission Certificate"
+  },
+  "streams": {
+    "science": "Science Stream",
+    "commerce": "Commerce Stream",
+    "arts": "Arts Stream",
+    "polytechnic": "Polytechnic",
+    "notEligible": "Not Eligible (<60%)"
+  },
+  "subjects": {
+    "bengali": "First Language (Bengali/Regional)",
+    "english": "Second Language (English)",
+    "math": "Mathematics",
+    "physicalScience": "Physical Science",
+    "lifeScience": "Life Science",
+    "history": "History",
+    "geography": "Geography",
+    "optional": "Optional Subject"
+  }
+}

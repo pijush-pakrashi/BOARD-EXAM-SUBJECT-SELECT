@@ -1,0 +1,255 @@
+.result-page-container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.certificate-card {
+  background: var(--bg-card, rgba(255, 255, 255, 0.05));
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+  position: relative;
+  overflow: hidden;
+}
+
+.certificate-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 6px;
+  background: linear-gradient(90deg, var(--color-primary, #667eea), var(--color-accent, #00d2ff));
+}
+
+.result-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 30px;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+  padding-bottom: 20px;
+}
+
+.student-info h2 {
+  font-size: 28px;
+  color: #fff;
+  margin: 0 0 10px;
+}
+
+.school-name {
+  color: var(--color-accent, #00d2ff);
+  font-size: 18px;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.meta-info {
+  margin-top: 15px;
+  color: #aaa;
+  font-size: 14px;
+}
+
+.meta-item {
+  margin-bottom: 5px;
+}
+
+.score-display {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.circular-percentage {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background: conic-gradient(var(--color-primary, #667eea) var(--p), rgba(255,255,255,0.1) 0);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  font-size: 24px;
+  font-weight: bold;
+  color: #fff;
+  margin-bottom: 15px;
+  box-shadow: 0 0 20px rgba(102, 126, 234, 0.3);
+  animation: fillChart 1.5s ease-out forwards;
+}
+
+.circular-percentage::after {
+  content: '';
+  position: absolute;
+  width: 84px;
+  height: 84px;
+  background: var(--bg-dark, #0a0e27);
+  border-radius: 50%;
+}
+
+.circular-percentage span {
+  z-index: 1;
+}
+
+@keyframes fillChart {
+  from { --p: 0%; }
+}
+
+.marks-table-container {
+  margin: 30px 0;
+}
+
+.marks-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: rgba(0,0,0,0.2);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.marks-table th, .marks-table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.marks-table th {
+  background: rgba(255,255,255,0.05);
+  color: #aaa;
+  font-weight: 500;
+}
+
+.marks-table td {
+  color: #fff;
+}
+
+.marks-table tr:last-child td {
+  border-bottom: none;
+}
+
+.marks-table tr.total-row td {
+  background: rgba(255,255,255,0.05);
+  font-weight: bold;
+  color: var(--color-accent, #00d2ff);
+}
+
+.action-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.btn-print {
+  padding: 12px 24px;
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.3);
+  border-radius: 8px;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s;
+}
+
+.btn-print:hover {
+  background: rgba(255,255,255,0.1);
+  border-color: #fff;
+}
+
+.upgrade-section {
+  margin-top: 40px;
+  padding-top: 30px;
+  border-top: 1px dashed rgba(255,255,255,0.2);
+}
+
+.upgrade-alert {
+  background: rgba(255, 193, 7, 0.1);
+  border: 1px solid rgba(255, 193, 7, 0.3);
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.upgrade-text h4 {
+  color: #ffc107;
+  margin: 0 0 5px 0;
+  font-size: 18px;
+}
+
+.upgrade-text p {
+  margin: 0;
+  color: #ddd;
+  font-size: 14px;
+}
+
+@media print {
+  body {
+    background: #fff;
+    color: #000;
+  }
+  
+  .certificate-card {
+    background: none;
+    box-shadow: none;
+    border: 2px solid #000;
+    color: #000;
+  }
+  
+  .student-info h2, .marks-table td, .meta-info {
+    color: #000;
+  }
+  
+  .school-name {
+    color: #333;
+  }
+  
+  .marks-table th {
+    background: #f0f0f0;
+    color: #000;
+  }
+  
+  .marks-table tr.total-row td {
+    color: #000;
+    background: #e0e0e0;
+  }
+  
+  .circular-percentage::after {
+    background: #fff;
+  }
+  
+  .circular-percentage {
+    box-shadow: none;
+  }
+  
+  .circular-percentage span {
+    color: #000;
+  }
+  
+  .action-buttons, .upgrade-section, .navbar, .footer {
+    display: none !important;
+  }
+}
+
+@media (max-width: 600px) {
+  .result-header {
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  .upgrade-alert {
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+  }
+}

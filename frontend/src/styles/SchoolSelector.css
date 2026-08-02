@@ -1,0 +1,144 @@
+.school-selector {
+  width: 100%;
+  position: relative;
+  font-family: inherit;
+}
+
+.school-selector-search {
+  width: 100%;
+  padding: 12px 16px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  color: #fff;
+  font-size: 16px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.school-selector-search:focus {
+  border-color: var(--color-primary, #667eea);
+  box-shadow: 0 0 10px rgba(102, 126, 234, 0.3);
+}
+
+.school-selector-filters {
+  display: flex;
+  gap: 10px;
+  margin: 10px 0;
+}
+
+.filter-btn {
+  padding: 6px 12px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  color: #aaa;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.filter-btn.active {
+  background: var(--color-primary, #667eea);
+  color: #fff;
+  border-color: var(--color-primary, #667eea);
+}
+
+.filter-btn:hover:not(.active) {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+}
+
+.school-list {
+  max-height: 250px;
+  overflow-y: auto;
+  background: var(--bg-card, rgba(255, 255, 255, 0.05));
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  margin-top: 5px;
+  display: flex;
+  flex-direction: column;
+}
+
+.school-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.school-list::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 3px;
+}
+
+.school-item {
+  padding: 12px 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: all 0.2s ease;
+}
+
+.school-item:last-child {
+  border-bottom: none;
+}
+
+.school-item:hover, .school-item.selected {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.school-item.selected {
+  border-left: 4px solid var(--color-accent, #00d2ff);
+}
+
+.school-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.school-name {
+  color: #fff;
+  font-weight: 500;
+}
+
+.school-district {
+  color: #aaa;
+  font-size: 12px;
+}
+
+.school-type-badge {
+  font-size: 10px;
+  padding: 4px 8px;
+  border-radius: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-weight: 600;
+}
+
+.school-type-badge.govt {
+  background: rgba(0, 210, 255, 0.15);
+  color: var(--color-accent, #00d2ff);
+  border: 1px solid rgba(0, 210, 255, 0.3);
+}
+
+.school-type-badge.private {
+  background: rgba(118, 75, 162, 0.15);
+  color: #d8b4fe;
+  border: 1px solid rgba(118, 75, 162, 0.3);
+}
+
+.no-results {
+  padding: 20px;
+  text-align: center;
+  color: #aaa;
+}
+
+@media (max-width: 480px) {
+  .school-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+}

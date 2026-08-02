@@ -1,0 +1,352 @@
+.registration-container {
+  padding: 2rem 0;
+}
+
+.reg-title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+
+/* Stepper */
+.stepper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 2rem;
+  gap: 0;
+}
+
+.step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+
+.step-circle {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.08);
+  border: 2px solid rgba(255,255,255,0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 1rem;
+  transition: all 0.4s ease;
+  color: var(--text-secondary);
+}
+
+.step.active .step-circle {
+  background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+  border-color: var(--color-primary);
+  color: #fff;
+  box-shadow: 0 0 20px rgba(102, 126, 234, 0.5);
+}
+
+.step.completed .step-circle {
+  background: var(--color-success);
+  border-color: var(--color-success);
+  color: #fff;
+}
+
+.step-label {
+  margin-top: 8px;
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  text-align: center;
+  max-width: 80px;
+}
+
+.step.active .step-label {
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+.step-line {
+  width: 60px;
+  height: 2px;
+  background: rgba(255,255,255,0.1);
+  margin: 0 8px;
+  margin-bottom: 28px;
+  transition: all 0.4s ease;
+}
+
+.step-line.completed {
+  background: var(--color-success);
+}
+
+/* Step Content */
+.step-content {
+  padding: 2rem;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.step-body h3 {
+  margin-bottom: 1.5rem;
+  font-size: 1.25rem;
+  color: var(--text-primary);
+}
+
+.form-group {
+  margin-bottom: 1.25rem;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.preview-badge {
+  margin-top: 1.5rem;
+  text-align: center;
+}
+
+/* Result Step */
+.result-step {
+  text-align: center;
+}
+
+.result-summary {
+  padding: 1rem 1.5rem;
+  margin: 1rem 0 1.5rem;
+  text-align: left;
+}
+
+.result-info-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* Percentage Circle SVG */
+.percentage-display {
+  margin: 1.5rem auto;
+}
+
+.percentage-circle {
+  position: relative;
+  width: 140px;
+  height: 140px;
+  margin: 0 auto;
+}
+
+.percentage-circle svg {
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+}
+
+.circle-bg {
+  fill: none;
+  stroke: rgba(255,255,255,0.08);
+  stroke-width: 8;
+}
+
+.circle-fill {
+  fill: none;
+  stroke: url(#gradient);
+  stroke: var(--color-primary);
+  stroke-width: 8;
+  stroke-linecap: round;
+  transition: stroke-dasharray 1s ease;
+}
+
+.percentage-value {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+.percentage-number {
+  font-size: 2rem;
+  font-weight: 800;
+  background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.percentage-symbol {
+  font-size: 1rem;
+  color: var(--text-secondary);
+}
+
+.total-marks-text {
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  margin-top: 8px;
+}
+
+/* Upgrade Box */
+.upgrade-box {
+  margin: 1.5rem auto;
+  padding: 1.5rem;
+  max-width: 450px;
+  text-align: center;
+  border: 1px solid rgba(0, 210, 255, 0.3);
+}
+
+.upgrade-box h4 {
+  color: var(--color-accent);
+  margin-bottom: 8px;
+}
+
+.upgrade-box p {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  margin-bottom: 12px;
+}
+
+/* Polytechnic Box */
+.polytechnic-box {
+  margin: 1.5rem auto;
+  padding: 1.25rem;
+  max-width: 450px;
+  text-align: center;
+  border: 1px solid rgba(240, 147, 251, 0.3);
+}
+
+.polytechnic-box h4 {
+  color: var(--color-gold);
+  margin-bottom: 6px;
+}
+
+.polytechnic-box p {
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+}
+
+/* Payment Section */
+.payment-section {
+  margin: 1.5rem auto;
+  max-width: 400px;
+}
+
+.btn-cancel {
+  background: transparent;
+  border: none;
+  color: var(--text-secondary);
+  cursor: pointer;
+  display: block;
+  margin: 12px auto 0;
+  font-size: 0.85rem;
+}
+
+.btn-cancel:hover {
+  color: var(--color-danger);
+}
+
+/* Upgrade Success */
+.upgrade-success {
+  background: rgba(16, 185, 129, 0.15);
+  border: 1px solid rgba(16, 185, 129, 0.4);
+  border-radius: var(--radius-md);
+  padding: 1rem;
+  margin: 1rem auto;
+  max-width: 400px;
+  color: var(--color-success);
+  font-weight: 600;
+}
+
+/* Admission Confirmed */
+.admission-confirmed {
+  margin: 2rem auto;
+  text-align: center;
+}
+
+.confirmed-check {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: var(--color-success);
+  color: #fff;
+  font-size: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1rem;
+  animation: scaleIn 0.4s ease;
+}
+
+@keyframes scaleIn {
+  from { transform: scale(0); }
+  to { transform: scale(1); }
+}
+
+.admission-confirmed h3 {
+  color: var(--color-success);
+}
+
+.admission-confirmed p {
+  color: var(--text-secondary);
+  margin: 8px 0 16px;
+}
+
+/* Button Group */
+.btn-group {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 2rem;
+  gap: 1rem;
+}
+
+.btn-group .btn-primary:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.btn-confirm {
+  width: 100%;
+  padding: 1rem;
+  font-size: 1.1rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .stepper {
+    gap: 0;
+  }
+  .step-line {
+    width: 30px;
+  }
+  .step-label {
+    font-size: 0.65rem;
+    max-width: 60px;
+  }
+  .step-content {
+    padding: 1.25rem;
+  }
+  .reg-title {
+    font-size: 1.5rem;
+  }
+  .result-info-row {
+    flex-direction: column;
+    gap: 4px;
+  }
+}
+
+@media (max-width: 480px) {
+  .step-circle {
+    width: 36px;
+    height: 36px;
+    font-size: 0.85rem;
+  }
+  .step-line {
+    width: 20px;
+  }
+}
